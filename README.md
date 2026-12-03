@@ -119,13 +119,9 @@ Os pacotes NuGet são restaurados automaticamente.
 Dashboard com indicadores • Controle de permissões por perfil • Exportação para CSV (abre no Excel) • Tema visual personalizado • Sistema de promoções com desconto automático na venda • Auditoria de operações
 
 ## Screenshots
-> Insira aqui os prints do sistema em execução (salve em `Docs/screenshots/`).
+> Na pasta 'screenshots' no projeto.
 
-| Login | Dashboard |
-|---|---|
-| ![Login](Docs/screenshots/login.png) | ![Dashboard](Docs/screenshots/dashboard.png) |
-| **Nova venda** | **Estoque** |
-| ![Venda](Docs/screenshots/venda.png) | ![Estoque](Docs/screenshots/estoque.png) |
+
 
 ## Licença
 ![LICENSE](./LICENSE)
