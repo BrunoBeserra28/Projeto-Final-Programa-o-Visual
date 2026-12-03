@@ -1,1 +1,0 @@
-Coloque aqui os prints das telas (login, dashboard, clientes, produtos, estoque, venda, historico).
