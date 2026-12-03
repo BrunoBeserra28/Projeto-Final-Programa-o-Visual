@@ -36,7 +36,7 @@ A papelaria vende materiais escolares e de escritório, informática, livros, ca
 | Marcel Airo Oliveira da Silva | 3023104505 |
 | Pedro Henrique Santos Lazaro | 924200098 |
 | Gabriel Augusto Tobadini | 924105743 |
-
+| Allan Victor dos Santos Abranches | 925209713 |
 ## Modelo do banco de dados
 - **15 tabelas**, com PKs, FKs, UNIQUE, CHECK e índices
 - **4 relacionamentos N:N**: `itens_venda` (Venda×Produto), `itens_pedido_compra` (Pedido×Produto), `produto_fornecedor` (Fornecedor×Produto), `promocao_produto` (Promoção×Produto)
